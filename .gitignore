@@ -15,3 +15,6 @@ Cargo.lock
 
 *.iml
 .idea/
+
+# AoC Input Files
+src/day*.txt
